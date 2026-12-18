@@ -1,0 +1,20 @@
+{
+  "name": "house-cost-book",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npx netlify-cli dev",
+    "dev:web": "vite",
+    "build": "vite build",
+    "create-user": "node --env-file=.env scripts/create-user.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.8.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": { "@vitejs/plugin-react": "^4.3.1", "vite": "^5.4.0" }
+}
